@@ -1,0 +1,22 @@
+services:
+  db:
+    image: mysql:8.0
+
+    container_name: smartcab-mysql
+
+    restart: always
+
+    environment:
+      MYSQL_DATABASE: smartcab
+      MYSQL_USER: smartcab
+      MYSQL_PASSWORD: 123456789a
+      MYSQL_ROOT_PASSWORD: 123456789a
+
+    ports:
+      - "3306:3306"
+
+    volumes:
+      - smartcab_data:/var/lib/mysql
+
+volumes:
+  smartcab_data:

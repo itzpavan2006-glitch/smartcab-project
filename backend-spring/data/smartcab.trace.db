@@ -1,0 +1,51 @@
+2026-05-21 12:06:35.620732+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table customers (id bigint not null [*]auto_increment, created_at datetime(6), email varchar(255) not null, name varchar(255), password varchar(255), phone varchar(255), token varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table customers (id bigint not null auto_increment, created_at datetime(6), email varchar(255) not null, name varchar(255), password varchar(255), phone varchar(255), token varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:06:35.640857+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table drivers (id bigint not null [*]auto_increment, availability bit, name varchar(255), phone varchar(255), plate varchar(255), rating float(53), status varchar(255), total_rides integer, user_id bigint, vehicle varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table drivers (id bigint not null auto_increment, availability bit, name varchar(255), phone varchar(255), plate varchar(255), rating float(53), status varchar(255), total_rides integer, user_id bigint, vehicle varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:06:35.647858+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table rides (id bigint not null [*]auto_increment, booked_at datetime(6), customer_id bigint, customer_name varchar(255), distance float(53), driver_id bigint, driver_name varchar(255), drop_location varchar(255), fare float(53), pickup varchar(255), rating integer, status varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table rides (id bigint not null auto_increment, booked_at datetime(6), customer_id bigint, customer_name varchar(255), distance float(53), driver_id bigint, driver_name varchar(255), drop_location varchar(255), fare float(53), pickup varchar(255), rating integer, status varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:06:35.654528+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CUSTOMERS" not found (this database is empty); SQL statement:
+alter table customers drop index UK_rfbvkrffamfql7cjmen8v976v [42104-224]
+2026-05-21 12:06:35.656529+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CUSTOMERS" not found; SQL statement:
+alter table customers add constraint UK_rfbvkrffamfql7cjmen8v976v unique (email) [42102-224]
+2026-05-21 12:07:37.577705+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table customers (id bigint not null [*]auto_increment, created_at datetime(6), email varchar(255) not null, name varchar(255), password varchar(255), phone varchar(255), token varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table customers (id bigint not null auto_increment, created_at datetime(6), email varchar(255) not null, name varchar(255), password varchar(255), phone varchar(255), token varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:07:37.597140+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table drivers (id bigint not null [*]auto_increment, availability bit, name varchar(255), phone varchar(255), plate varchar(255), rating float(53), status varchar(255), total_rides integer, user_id bigint, vehicle varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table drivers (id bigint not null auto_increment, availability bit, name varchar(255), phone varchar(255), plate varchar(255), rating float(53), status varchar(255), total_rides integer, user_id bigint, vehicle varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:07:37.604716+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table rides (id bigint not null [*]auto_increment, booked_at datetime(6), customer_id bigint, customer_name varchar(255), distance float(53), driver_id bigint, driver_name varchar(255), drop_location varchar(255), fare float(53), pickup varchar(255), rating integer, status varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table rides (id bigint not null auto_increment, booked_at datetime(6), customer_id bigint, customer_name varchar(255), distance float(53), driver_id bigint, driver_name varchar(255), drop_location varchar(255), fare float(53), pickup varchar(255), rating integer, status varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:07:37.610716+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CUSTOMERS" not found (this database is empty); SQL statement:
+alter table customers drop index UK_rfbvkrffamfql7cjmen8v976v [42104-224]
+2026-05-21 12:07:37.611716+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CUSTOMERS" not found; SQL statement:
+alter table customers add constraint UK_rfbvkrffamfql7cjmen8v976v unique (email) [42102-224]
+2026-05-21 12:07:42.943092+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+select u1_0.id,u1_0.availability,u1_0.created_at,u1_0.driver_status,u1_0.email,u1_0.name,u1_0.password,u1_0.phone,u1_0.plate,u1_0.rating,u1_0.role,u1_0.token,u1_0.vehicle from users u1_0 where u1_0.email=? [42104-224]
+2026-05-21 12:08:10.566890+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table customers (id bigint not null [*]auto_increment, created_at datetime(6), email varchar(255) not null, name varchar(255), password varchar(255), phone varchar(255), token varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table customers (id bigint not null auto_increment, created_at datetime(6), email varchar(255) not null, name varchar(255), password varchar(255), phone varchar(255), token varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:08:10.586308+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table drivers (id bigint not null [*]auto_increment, availability bit, name varchar(255), phone varchar(255), plate varchar(255), rating float(53), status varchar(255), total_rides integer, user_id bigint, vehicle varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table drivers (id bigint not null auto_increment, availability bit, name varchar(255), phone varchar(255), plate varchar(255), rating float(53), status varchar(255), total_rides integer, user_id bigint, vehicle varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:08:10.598308+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create table rides (id bigint not null [*]auto_increment, booked_at datetime(6), customer_id bigint, customer_name varchar(255), distance float(53), driver_id bigint, driver_name varchar(255), drop_location varchar(255), fare float(53), pickup varchar(255), rating integer, status varchar(255), primary key (id)) engine=InnoDB"; expected "DEFAULT, GENERATED, ON UPDATE, DEFAULT ON NULL, SEQUENCE, SELECTIVITY, COMMENT, CONSTRAINT, COMMENT, PRIMARY KEY, UNIQUE, NOT NULL, CHECK, REFERENCES, ,, )"; SQL statement:
+create table rides (id bigint not null auto_increment, booked_at datetime(6), customer_id bigint, customer_name varchar(255), distance float(53), driver_id bigint, driver_name varchar(255), drop_location varchar(255), fare float(53), pickup varchar(255), rating integer, status varchar(255), primary key (id)) engine=InnoDB [42001-224]
+2026-05-21 12:08:10.618312+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CUSTOMERS" not found (this database is empty); SQL statement:
+alter table customers drop index UK_rfbvkrffamfql7cjmen8v976v [42104-224]
+2026-05-21 12:08:10.620311+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "CUSTOMERS" not found; SQL statement:
+alter table customers add constraint UK_rfbvkrffamfql7cjmen8v976v unique (email) [42102-224]
+2026-05-21 12:08:16.712586+05:30 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+select u1_0.id,u1_0.availability,u1_0.created_at,u1_0.driver_status,u1_0.email,u1_0.name,u1_0.password,u1_0.phone,u1_0.plate,u1_0.rating,u1_0.role,u1_0.token,u1_0.vehicle from users u1_0 where u1_0.email=? [42104-224]
